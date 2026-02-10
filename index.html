@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Para ti ❤️</title>
+
+<style>
+body{
+    margin:0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(180deg,#ffdde1,#ee9ca7);
+    color:#333;
+    text-align:center;
+}
+
+section{
+    padding:80px 20px;
+}
+
+h1{font-size:50px;}
+h2{font-size:35px;}
+p{font-size:20px; max-width:600px; margin:auto;}
+
+.card{
+    background:white;
+    padding:30px;
+    margin:30px auto;
+    border-radius:20px;
+    width:80%;
+    max-width:600px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+button{
+    padding:18px 35px;
+    font-size:22px;
+    border:none;
+    border-radius:12px;
+    cursor:pointer;
+    margin:10px;
+}
+
+.si{background:#ff4d6d;color:white;}
+.no{background:#ccc;}
+
+#respuesta{
+    font-size:28px;
+    margin-top:20px;
+    display:none;
+}
+</style>
+</head>
+
+<section>
+<h2>Tengo una pregunta importante… 🥺</h2>
+<h1>¿Quieres ser mi San Valentín?</h1>
+
+<button class="si" onclick="respuestaSi()">SÍ ❤️</button>
+<button class="no" onclick="respuestaNo()">No 😢</button>
+
+<div id="respuesta"></div>
+</section>
+
+<script>
+function respuestaSi(){
+document.getElementById("respuesta").style.display="block";
+document.getElementById("respuesta").innerHTML="Sabía que dirías que sí 😭💖 Te quiero muchísimo";
+}
+
+function respuestaNo(){
+document.getElementById("respuesta").style.display="block";
+document.getElementById("respuesta").innerHTML="Error… esa opción no era válida 😂 intenta otra vez";
+}
+</script>
+
+</body>
+</html>
